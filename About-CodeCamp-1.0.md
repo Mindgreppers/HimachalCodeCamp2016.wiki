@@ -16,3 +16,5 @@ We have a capacity of around 40 participants. As of 17th January, 2016 we have a
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
 Find out more at http://jaaga.in/code-camp-cont/
+
+If you have any questions or suggestions, you may start the discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
