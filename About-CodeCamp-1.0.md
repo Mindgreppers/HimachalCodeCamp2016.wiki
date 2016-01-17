@@ -11,10 +11,12 @@ A peer to peer environment to facilitate
 
 [Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
-We have a capacity of around 40 participants. As of 17th January, 2016 we have already received 25 applications. Shortlisted applications will be informed on March 13th. Himachali students will be given a preference. 
+As of 17th January, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on March 13th. Himachali students will be given a preference. 
 
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
-Find out more at http://jaaga.in/code-camp-cont/
+Find out more at http://jaaga.in/code-camp-cont
 
-If you have any questions or suggestions, you may start the discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
+If you have any questions or suggestions, feel free to start a discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
+
+This is a partnership between [Jaaga Study](http://jaaga.in/study) and [Mindgrep/Ghoomakad/Infinity](http://hackerspaces.org/wiki/infinity)
