@@ -1,0 +1,18 @@
+#Coding, camping and yoga in the Himalayas
+
+A peer to peer environment to facilitate
+
+* Learning how to code
+* Teaching how to code
+* Contributing to open source and/or [CodeForIndia](http://codeforindia.org/)
+* Making your own open source application
+* Practicing puzzles on HackerRank
+* Doing Yoga
+
+[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
+
+We have a capacity of around 40 participants. As of 17th January, 2016 we have already received 25 applications. Shortlisted applications will be informed on March 13th. Himachali students will be given a preference. 
+
+The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
+
+Find out more at http://jaaga.in/code-camp-cont/
