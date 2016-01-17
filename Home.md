@@ -19,4 +19,4 @@ Find out more at http://jaaga.in/code-camp-cont
 
 If you have any questions or suggestions, feel free to start a discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
 
-This is a partnership between [Jaaga Study](http://jaaga.in/study) and [Mindgrep/Ghoomakad/Infinity](http://hackerspaces.org/wiki/infinity)
+This is a partnership between [Jaaga Study](http://jaaga.in/study) and [Infinity space](http://hackerspaces.org/wiki/infinity)
