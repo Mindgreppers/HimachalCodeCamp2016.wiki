@@ -18,6 +18,14 @@ The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village 
 
 Find out more at http://jaaga.in/code-camp-cont
 
-If you have any questions or suggestions, feel free to start a discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
+Total expense for eight weeks of camp is expected to be around Rs. 15000.
+
+### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
+On the sidelines, there will be a track on full stack development in Javascript/nodejs/react/react-native-android/elasticsearch, by the hackers at Infinity space. The hackbase is currently working on two socially important open source projects on JS stack. Those interested in full stack JS development, and community service are invited to contribute. Irrespective of the contribution to these projects, there will also be some stand alone sessions on the same stack.
+
+###Java and Android
+Freeman from Jaaga Study will take a track on Java and Android development.
+
+That's about it for now. If you have any questions or suggestions, feel free to start a discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
 
 This is a partnership between [Jaaga Study](http://jaaga.in/study) and [Infinity space](http://hackerspaces.org/wiki/infinity)
