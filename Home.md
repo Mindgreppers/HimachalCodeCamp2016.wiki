@@ -21,7 +21,7 @@ Find out more at http://jaaga.in/code-camp-cont
 Total expense for eight weeks of camp is expected to be around Rs. 15000.
 
 ### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
-Infinity hackbase is currently working on two open source community projects on JS stack. Those interested in full stack JS development, and community service are invited to contribute. Irrespective of the contribution to these projects, there will also be some stand alone sessions on the same stack.
+There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack. Those interested are welcome to contribute. 
 
 ###Java and Android
 Freeman from Jaaga Study will take a track on Java and Android development.
