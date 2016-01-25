@@ -18,7 +18,7 @@ The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village 
 
 Find out more at http://jaaga.in/code-camp-cont
 
-Total expense for eight weeks of camp is expected to be around Rs. 15000.
+Total expense for eight weeks of camp is expected to be around Rs. 15000. Participants from Himachal can apply for a scholarship too.
 
 ### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
 There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack - [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama). Those with Javascript experience are welcome to contribute and learn on the way.
