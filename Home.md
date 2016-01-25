@@ -5,7 +5,7 @@ A peer to peer environment to facilitate
 
 * Learning how to code
 * Teaching how to code
-* Contributing to open source and/or [CodeForIndia](http://codeforindia.org/)
+* Contributing to open source - [CodeForIndia](http://codeforindia.org/), [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama) or a project of your choice
 * Making your own open source application
 * Practicing puzzles on HackerRank
 * Doing Yoga
@@ -21,7 +21,7 @@ Find out more at http://jaaga.in/code-camp-cont
 Total expense for eight weeks of camp is expected to be around Rs. 15000.
 
 ### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
-There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack. Those interested are welcome to contribute. 
+There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack - [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama). Those with Javascript experience are welcome to contribute and learn on the way.
 
 ###Java and Android
 Freeman from Jaaga Study will take a track on Java and Android development.
