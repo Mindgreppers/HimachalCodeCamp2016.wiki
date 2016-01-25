@@ -7,6 +7,7 @@ A peer to peer environment to facilitate
 * Teaching how to code
 * Contributing to open source - [CodeForIndia](http://codeforindia.org/), [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama) or a project of your choice
 * Making your own open source application
+* Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
 * Practicing puzzles on HackerRank
 * Doing Yoga
 
