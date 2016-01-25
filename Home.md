@@ -12,7 +12,7 @@ A peer to peer environment to facilitate
 * Doing Yoga and making some music
 * Having a cultural exchange with a village
 
-[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
+###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
 As of 17th January, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
