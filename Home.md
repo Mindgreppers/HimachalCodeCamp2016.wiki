@@ -12,7 +12,7 @@ A peer to peer environment to facilitate
 
 [Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
-As of 17th January, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on March 13th. Himachali students will be given a preference. 
+As of 17th January, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
