@@ -9,7 +9,8 @@ A peer to peer environment to facilitate
 * Making your own open source application
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
 * Practicing puzzles on HackerRank
-* Doing Yoga
+* Doing Yoga and making some music
+* Having a cultural exchange with a village
 
 [Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
