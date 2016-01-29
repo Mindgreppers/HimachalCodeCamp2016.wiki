@@ -19,9 +19,7 @@ As of 17th January, 2016 we have received 25 applications. We have a capacity of
 
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
-Find out more at http://jaaga.in/code-camp-cont
-
-This is a community service initiative. Total expense (food, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000.  Participants from Himachal can apply for a scholarship too. 
+This is a community service initiative. Total expense (food, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  Participants from Himachal can apply for a scholarship. 
 
 ### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
 There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack - [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama). Those with Javascript experience are welcome to contribute and learn on the way.
