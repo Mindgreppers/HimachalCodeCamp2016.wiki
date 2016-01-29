@@ -1,5 +1,6 @@
 #Coding, camping and yoga in the Himalayas
 ##April 4th -May 20th 2016
+###Leading into [HillHacks.in](http://HillHacks.in) May 21 to June 5
 
 A peer to peer environment to facilitate
 
