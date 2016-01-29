@@ -25,8 +25,12 @@ This is a community service initiative. Total expense (food, stay, internet, fac
 ### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
 There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack - [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama). Those with Javascript experience are welcome to contribute and learn on the way.
 
-###Java and Android
-Freeman from Jaaga Study will take a track on Java and Android development.
+###HackerRank & CodeAcademy & Udacity
+Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. 
+
+###CodeForIndia X-Prize Submission
+Freeman will also be coordinating a number of volunteers to help develop an Android application to help kids learn math and language skills. While we can use a variety of different skills from Java to illustration on this project, absolute beginners should first gain experience working on smaller projects Ayush will help organize.
+
 
 That's about it for now. If you have any questions or suggestions, feel free to start a discussion on our [github issues page](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues)
 
