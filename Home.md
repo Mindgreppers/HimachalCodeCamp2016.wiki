@@ -15,21 +15,26 @@ A peer to peer environment to facilitate
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
-As of 17th January, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
+As of 4th February, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
-This is a community service initiative. Total expense (food, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  Participants from Himachal can apply for a scholarship. 
+This is a community service initiative. Total expense (three meals, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  For day scholars the cost should be around Rs. 4500 for six weeks.
 
-### Full stack Javascript: JS/React/React-native-android/Nodejs/Elasticsearch
-There will be sessions on full stack Javascript development by Ayush and Pankaj. Also, Infinity hackbase is currently working on two open source projects on JS stack - [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama). Those with Javascript experience are welcome to contribute and learn on the way.
+_Participants from Himachal can apply for a scholarship_ 
 
-###HackerRank & CodeAcademy & Udacity
-Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. 
+### Open source projects
+During the 2:30 - 4:30 PM slot, we will do projects. A suggested list of projects is being compiled. Raise an issue to submit an idea. There two projects by Infinity space on Javascript stack - [LifeMaker - hybrid android app in React-native/nodejs/elasticsearch](http://github.com/mindgreppers/lifemaker/wiki), [Dalai Lama - react/nodejs/elasticsearch](https://github.com/mindgreppers/dalailama). We will pick up small projects, or contribute to part of a big project, in teams or solo, and try to make a substantial development in six weeks. At the end of the event, there will be demo of the projects accomplished by us. 
+
+###Morning programming practice: HackerRank & CodeAcademy & Udacity
+Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. Also, experienced programmers will be present as assistant mentors in this session.
 
 ###CodeForIndia X-Prize Submission
 Freeman will also be coordinating a number of volunteers to help develop an Android application to help kids learn math and language skills. While we can use a variety of different skills from Java to illustration on this project, absolute beginners should first gain experience working on smaller projects Ayush will help organize.
 
+####Daily Schedule
+
+You will find the daily schedule on [this page](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/About-CodeCamp-1.0).
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
