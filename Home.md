@@ -34,7 +34,7 @@ Freeman will also be coordinating a number of volunteers to help develop an Andr
 
 ####Daily Schedule
 
-You will find the daily schedule on [this page](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/About-CodeCamp-1.0).
+You will find the daily schedule on [this page](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Daily-Schedule).
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
