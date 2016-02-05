@@ -19,12 +19,12 @@ As of 4th February, 2016 we have received 25 applications. We have a capacity of
 
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
-This is a community service initiative. Total expense (three meals, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  For day scholars the cost should be around Rs. 4500 for six weeks.
+This is a community service initiative. Total expense (three meals, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  For Himachali day scholars the cost should be around Rs. 4500 for six weeks.
 
 _Participants from Himachal can apply for a scholarship_ 
 
 ### Open source projects
-During the 2:30 - 4:30 PM slot, we will do projects. A suggested list of projects is being compiled. Raise an issue to submit an idea. There two projects by Infinity space on Javascript stack - [LifeMaker - hybrid android app in React-native/nodejs/elasticsearch](http://github.com/mindgreppers/lifemaker/wiki), [Dalai Lama - react/nodejs/elasticsearch](https://github.com/mindgreppers/dalailama). We will pick up small projects, or contribute to part of a big project, in teams or solo, and try to make a substantial development in six weeks. At the end of the event, there will be demo of the projects accomplished by us. 
+During the 2:30 - 4:30 PM slot, we will do projects. A suggested list of projects is being compiled. Raise an issue to submit an idea. There two projects by Infinity space on Javascript stack - [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app in React-native/nodejs/elasticsearch, [Dalai Lama](https://github.com/mindgreppers/dalailama) - react/nodejs/elasticsearch. We will pick up small projects, or contribute to part of a big project, in teams or solo, and try to make a substantial development in six weeks. At the end of the event, there will be demo of the projects accomplished by us. 
 
 ###Morning programming practice: HackerRank & CodeAcademy & Udacity
 Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. Also, experienced programmers will be present as assistant mentors in this session.
