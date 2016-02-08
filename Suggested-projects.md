@@ -41,7 +41,7 @@ TODO: Tests using a promise based library
 
 Generic Information and archive management, and a searchable database for any kind of entities, relationships or media assets (audio/video/images)
 * Track and locate your media assets and digital files
-** Millions of assets
+  * Millions of assets
 ** Hundreds or thousands of terabytes
 ** Supports hundreds of audio, video and image formats using FFMPEG and exif. 
 * Maintain digital archives
