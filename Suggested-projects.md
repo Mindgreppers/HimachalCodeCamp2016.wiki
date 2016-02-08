@@ -1,5 +1,9 @@
 #LifeMaker
+
 Connecting people for unified _awakening and action_.
+Android app to be made at CodeCamp and launched at Hillhacks.
+
+Stack: elasticsearch, nodejs, react-native-android
 
 [Find more](http://github.com/mindgreppers/lifemaker/wiki)
 
