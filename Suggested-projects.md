@@ -30,4 +30,6 @@ Power up the Elasticsearch client in Javascript.
 * Relationship management in Nosql (Being added in upcoming major release)
 * Role based CRUD access _on read, index, create, search, get, mget, msearch etc_ (Being added in upcoming major release)
 
+[>>More](https://github.com/Mindgreppers/epicsearch)
+
 TODO: Tests using a promise based library
