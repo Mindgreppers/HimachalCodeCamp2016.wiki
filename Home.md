@@ -4,8 +4,9 @@ __Leading into [HillHacks.in](http://HillHacks.in) May 21 to June 5__
 
 A peer to peer environment to facilitate
 
-* Learning how to code
-* Teaching how to code
+* Learning and teaching
+  * Basics of programming. Java, JS
+  * Android and web development
 * Contributing to open source - [>>Pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects) [>>Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
 * Making and launching LifeMaker
