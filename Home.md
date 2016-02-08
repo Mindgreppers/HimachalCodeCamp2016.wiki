@@ -6,8 +6,7 @@ A peer to peer environment to facilitate
 
 * Learning how to code
 * Teaching how to code
-* Contributing to open source - [>>pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects). [>>Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6).
-* Making your own open source application
+* Contributing to open source - [>>pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects) [>>Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
 * Making and launching LifeMaker
 * Practicing puzzles on HackerRank, freecodecamp
