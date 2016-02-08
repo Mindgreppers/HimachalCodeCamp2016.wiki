@@ -1,4 +1,4 @@
-#LifeMaker
+#LifeMaker - Proposed by [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
 
 Connecting people for unified _awakening and action_.
 Android app to be made at CodeCamp and launched at Hillhacks.
