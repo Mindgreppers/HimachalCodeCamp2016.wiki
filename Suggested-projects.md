@@ -1,3 +1,9 @@
+#LifeMaker
+Connecting people for unified _awakening and action_.
+
+(Find more here)[http://github.com/mindgreppers/lifemaker/wiki]
+
+#Avifauna of Pong Lake: Proposed by Prabhu Shiv Singh
 I would like to submit my current project - "Avifauna of Pong Lake" for the Code Camp.
 The front-end is basic HTML, Jquery, CSS - participants could learn tables and hover functions.
 Participants could add additional functionality, like Ishan Sharma contributed sortable tables.
