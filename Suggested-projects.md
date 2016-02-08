@@ -1,7 +1,7 @@
 #LifeMaker
 ####Incubated at [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
 
-A network of collaborators for
+A global-local network for
 > Awakening and action _for growth_
 
 Android app is currently being given a structure. App to be made an tested during CodeCamp. Launched at Hillhacks.
