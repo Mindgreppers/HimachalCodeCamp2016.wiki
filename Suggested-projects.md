@@ -1,10 +1,10 @@
 #LifeMaker
 ###Proposed by [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
 
-People from different countries and philosophies of life unifying for the common goal of
-> awakening and action _for growth_
+A network of collaborators for
+> Awakening and action _for growth_
 
-Android app, the platform to connect and collaborate, to be made at CodeCamp and launched at Hillhacks.
+Android app is currently being given a structure. App to be made an tested during CodeCamp. Launched at Hillhacks.
 
 Stack: elasticsearch, nodejs, react-native-android
 
