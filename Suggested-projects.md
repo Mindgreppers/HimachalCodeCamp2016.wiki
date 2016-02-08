@@ -1,7 +1,7 @@
 #LifeMaker
 Connecting people for unified _awakening and action_.
 
-(Find more here)[http://github.com/mindgreppers/lifemaker/wiki]
+[Find more](http://github.com/mindgreppers/lifemaker/wiki)
 
 #Avifauna of Pong Lake: Proposed by Prabhu Shiv Singh
 I would like to submit my current project - "Avifauna of Pong Lake" for the Code Camp.
