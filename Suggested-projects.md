@@ -1,12 +1,14 @@
 #LifeMaker
 ###Proposed by [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
 
-Connecting people for unified _awakening and action_.
-Android app to be made at CodeCamp and launched at Hillhacks.
+People from different countries and philosophies of life unifying for the common goal of
+> awakening and action _for growth_
+
+Android app, the platform to connect and collaborate, to be made at CodeCamp and launched at Hillhacks.
 
 Stack: elasticsearch, nodejs, react-native-android
 
-[Find more](http://github.com/mindgreppers/lifemaker/wiki)
+[>>More](http://github.com/mindgreppers/lifemaker/wiki)
 
 #Avifauna of Pong Lake
 ###Proposed by Prabhu Shiv Singh
