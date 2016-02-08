@@ -42,25 +42,21 @@ TODO: Tests using a promise based library
 Generic Information and archive management, and a searchable database for any kind of entities, relationships or media assets (audio/video/images)
 * Track and locate your media assets and digital files
   * Millions of assets
-** Hundreds or thousands of terabytes
-** Supports hundreds of audio, video and image formats using FFMPEG and exif. 
+  * Hundreds or thousands of terabytes
+  * Supports hundreds of audio, video and image formats using FFMPEG and exif. 
 * Maintain digital archives
-** Easy to sync file and media information from hard disks
-** Supports multiple kinds of storage media(internet, hard disks, tapes, cassettes, dvds)
+ * Easy to sync file and media information from hard disks
+ * Supports multiple kinds of storage media(internet, hard disks, tapes, cassettes, dvds)
 * Create, manage and track information
-** Define and manage any kind of entities, assets and relations
-** Easy configuration.
-** Fully customizable 
-** A consistent, easy to use, responsive interface
+ * Define and manage any kind of entities, assets and relations
+ * Easy configuration.
+ * Fully customizable 
+ * A consistent, easy to use, responsive interface
 * Search and data analytics
-** Built using elasticsearch: Most powerful, open source search engine of today
-** Multi-lingual 
-** Can do innumerable kinds of interesting analysis of data
-
-
+ * Built using elasticsearch: Most powerful, open source search engine of today
+ * Multi-lingual 
+ * Can do innumerable kinds of interesting analysis of data
 
 > Being made, to put to 'permanence', life, teaching and _any thing else_ of His Holiness Dalai Lama . 
 
-* Multi-purpose - Tweak it to meta-manage data archives, connected pieces of information 
-* responsive user interface with 'elastic and generic' backend and schema. 
-* Multi-lingual
+[>>On Github](https://github.com/Mindgreppers/DalaiLama)
