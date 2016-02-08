@@ -6,11 +6,14 @@ A peer to peer environment to facilitate
 
 * Learning how to code
 * Teaching how to code
-* Contributing to open source - [CodeForIndia](http://codeforindia.org/), [LifeMaker](http://mindgreppers.github.io/lifemaker), [Dalai Lama](https://github.com/mindgreppers/dalailama) or a project of your choice
+* Contributing to open source - [>>pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects). [>>Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6).
 * Making your own open source application
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
-* Practicing puzzles on HackerRank
-* Doing Yoga and making some music
+* Making and launching LifeMaker
+* Practicing puzzles on HackerRank, freecodecamp
+* Yoga in mornings. 
+* Conducting or participating in sessions/activities around _knowledge share, exploration, community service, music, fitness_ etc. 17:00 to rest of the night on weekdays. Full weekends.
+* Excursions into the mountains and nature
 * Having a cultural exchange with a village
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
