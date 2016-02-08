@@ -1,5 +1,5 @@
 #LifeMaker
-###Proposed by [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
+###Incubated at [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
 
 A network of collaborators for
 > Awakening and action _for growth_
@@ -11,7 +11,7 @@ Stack: elasticsearch, nodejs, react-native-android
 [>>More](http://github.com/mindgreppers/lifemaker/wiki)
 
 #Avifauna of Pong Lake
-###Proposed by Prabhu Shiv Singh
+###Owned and proposed by Prabhu Shiv Singh
 I would like to submit my current project - "Avifauna of Pong Lake" for the Code Camp.
 The front-end is basic HTML, Jquery, CSS - participants could learn tables and hover functions.
 Participants could add additional functionality, like Ishan Sharma contributed sortable tables.
@@ -21,3 +21,13 @@ I have a wish-list of features, and would appreciate any help with this:
 Public Site - http://prabhu9484.github.io/birds2.html
 Public Repository - https://github.com/prabhu9484/prabhu9484.github.io
 Project Documentation - https://github.com/prabhu9484/prabhu9484.github.io/wiki/Avifauna-of-Pong-Lake---Project-Plan
+
+#Epicsearch
+###Incubated at [Infinity Hackbase](http://hackerspaces.org/wiki/infinity)
+Power up the Elasticsearch client in Javascript. 
+* An easy and clean way to batch queries of same type for better performance and neat code
+* Utility functions for syntactic sugar
+* Relationship management in Nosql (Being added in upcoming major release)
+* Role based CRUD access _on read, index, create, search, get, mget, msearch etc_ (Being added in upcoming major release)
+
+TODO: Tests using a promise based library
