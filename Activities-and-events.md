@@ -6,3 +6,5 @@
 * Bhajan and music - by code campers, villagers and local artists. We will do this twice a week. Calendar will be filled in
 * Yoga - everyday morning 8 - 9 AM
 * A day long music gathering with Dhaam (community feast) - A community feast and a day of music and performances by campers and locals, inviting Rakkar and neighboring villages
+
+###[Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new) for an activity
