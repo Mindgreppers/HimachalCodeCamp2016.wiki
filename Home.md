@@ -20,9 +20,11 @@ A peer to peer environment to facilitate
 
 As of 12th February, 2016 we have received 69 applications. We have a capacity of maximum 40 participants. We ar speaking with participants to get to know them. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
-### Location
+### Location and travel
 
 The host is [Infinity Hackbase](http://hackerspaces.org/wiki/infinity), at Ghoomakad, village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India. You can find the location on Google Maps or Open Street Map.
+
+For travel tips, visit [this page](travel).
 
 ### Cost of the camp and GuruDakshina (donation to Guru)
 
