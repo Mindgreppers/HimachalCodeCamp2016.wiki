@@ -17,8 +17,9 @@ A peer to peer environment to facilitate
 * Having a cultural exchange with a village
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
+#### Application deadline: 25th February
 
-As of 12th February, 2016 we have received 69 applications. We have a capacity of maximum 40 participants. We ar speaking with participants to get to know them. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
+As of 12th February, 2016 we have received 69 applications. We have a capacity of maximum 40 participants. We are speaking with participants to get to know them. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
 ### Location and travel
 
