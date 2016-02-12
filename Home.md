@@ -7,7 +7,9 @@ A peer to peer environment to facilitate
 * Learning, practicing and teaching
   * Basics of programming. Focus on Java, JS
   * Android and web development
-* Contributing to open source - [>>Pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects) [>>Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
+* Contributing to open source 
+  * [>>Pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects)   
+  * [>>Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
 * Making and launching [LifeMaker](github.com/mindgreppers/lifemaker/wiki)
 * Yoga in mornings. 
@@ -16,7 +18,7 @@ A peer to peer environment to facilitate
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
-As of 4th February, 2016 we have received 25 applications. We have a capacity of around 40 participants. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
+As of 12th February, 2016 we have received 69 applications. We have a capacity of maximum 40 participants. We ar speaking with participants to get to know them. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
 The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
 
