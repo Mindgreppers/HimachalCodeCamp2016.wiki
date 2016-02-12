@@ -16,6 +16,6 @@ If coming from Dharamsala bus stop or town, take a bus to Fatehpur.
 From Fatehpur, walk up 1.5 kms to reach Ghoomakad, near school groumd, village Rakkar. 
 
 ### Some taxi numbers from Rakkar
-Sanju 9736156453
-Phinnu 9882817429
-Rajesh 9882400414
+* Sanju 9736156453
+* Phinnu 9882817429
+* Rajesh 9882400414
