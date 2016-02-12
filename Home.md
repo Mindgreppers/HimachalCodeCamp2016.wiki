@@ -20,11 +20,24 @@ A peer to peer environment to facilitate
 
 As of 12th February, 2016 we have received 69 applications. We have a capacity of maximum 40 participants. We ar speaking with participants to get to know them. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
 
-The host is [Infinity Space](http://hackerspaces.org/wiki/infinity) and village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India.
+### Location
 
-This is a community service initiative. Total expense (three meals, stay, internet, facilities) for six weeks of camp is expected to stay within Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  For Himachali day scholars the cost should be around Rs. 4500 for six weeks.
+The host is [Infinity Hackbase](http://hackerspaces.org/wiki/infinity), at Ghoomakad, village Rakkar in the laps of majestic Dhauladhar range of Dharamsala, India. You can find the location on Google Maps or Open Street Map.
 
-_Participants from Himachal can apply for a scholarship_ 
+### Cost of the camp and GuruDakshina (donation to Guru)
+
+We will publish a budget by 19th February.
+
+This is a community service initiative and we would like it to be self-sustainable through contribution from attendees in terms of money or food from their farm. 
+ 
+#### Cost for full time attendees
+Total cost on camp (three meals, camp stay, internet, facilities) for six weeks, per attendee is expected to stay around Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  
+
+### Cost for day scholars
+For day scholars the cost to camp should be around Rs. 4500 for six weeks. Final cost to be updated by 19th Feb.
+
+#### Scholarships are available for Himachali students
+For Himachali learners from financially poor background, there can be a partial or full waiver of the fee. Will be great if you can still contribute towards your food by bring in rice or daal from your farm (if you have one)
 
 ### Open source projects
 During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new). There are some projects by Infinity space on Javascript stack, out of which we will be focusing most on - [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app in React-native/nodejs/elasticsearch to be made and launched at CodeCamp!, [Dalai Lama](https://github.com/mindgreppers/dalailama) - react/nodejs/elasticsearch. 
