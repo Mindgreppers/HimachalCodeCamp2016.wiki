@@ -11,7 +11,7 @@ A peer to peer environment to facilitate
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) entries due in November
 * Making and launching [LifeMaker](github.com/mindgreppers/lifemaker/wiki)
 * Yoga in mornings. 
-* Conducting or participating in [sessions/activities](activities) around _knowledge share, exploration, community service, music, fitness_ etc. 17:00 to rest of the night on weekdays. Full weekends.
+* Conducting and participating in [sessions/activities](activities-and-events) around _knowledge share, treks, self-exploration, community service, music, fitness_ etc. _17:00 to rest of the night on weekdays. Full weekends._ [Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new)
 * Having a cultural exchange with a village
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
