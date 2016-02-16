@@ -29,7 +29,7 @@ For travel tips, visit [this page](travel).
 
 ### Cost of the camp and GuruDakshina (donation to Guru)
 
-Total estimate of the expenses should be somewhere between 389,250 INR to 5,06,750 INR. Here's a detailed breakdown of the expenses: https://docs.google.com/spreadsheets/d/1EIukrJNAbknal9yvjAW9ZON8pCO7cz4FpVM3yeZ5OXg/edit#gid=0
+Total estimate of the expenses should be somewhere between 389,250 INR to 5,06,750 INR depending upon the number of attendees. Here's a detailed breakdown of the expenses: https://docs.google.com/spreadsheets/d/1EIukrJNAbknal9yvjAW9ZON8pCO7cz4FpVM3yeZ5OXg/edit#gid=0
 
 This is a community service initiative and we would like it to be self-sustainable through contribution from attendees in terms of money or food from their farm. 
  
