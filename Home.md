@@ -2,7 +2,9 @@
 ##April 4th -May 20th 2016 
 __Leading into [HillHacks.in](http://HillHacks.in) May 21 to June 5__
 
-A peer to peer environment to facilitate
+##LAST WEEK TO [APPLY](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)!!!
+
+CodeCamp is a peer to peer environment to facilitate
 
 * Learning, practicing and teaching
   * Basics of programming. Focus on Java, JS
