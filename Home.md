@@ -17,9 +17,9 @@ A peer to peer environment to facilitate
 * Having a cultural exchange with a village
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
-#### Application deadline: 25th February
+#### Application deadline: 3rd March
 
-As of 12th February, 2016 we have received 69 applications. We have a capacity of maximum 40 participants. We are speaking with participants to get to know them. Shortlisted applicants will be informed on February 28th, 2016. Himachali students will be given a preference. 
+We have a capacity of maximum 40 participants. We are speaking with participants to get to know them. Applicants will be informed before March 6th, 2016. 
 
 ### Location and travel
 
@@ -27,17 +27,11 @@ The host is [Infinity Hackbase](http://hackerspaces.org/wiki/infinity), at Ghoom
 
 For travel tips, visit [this page](travel).
 
-### Cost of the camp and GuruDakshina (donation to Guru)
-
-Total estimate of the expenses should be somewhere between 389,250 INR to 5,06,750 INR depending upon the number of attendees. Here's a detailed breakdown of the expenses: https://docs.google.com/spreadsheets/d/1EIukrJNAbknal9yvjAW9ZON8pCO7cz4FpVM3yeZ5OXg/edit#gid=0
-
-This is a community service initiative and we would like it to be self-sustainable through contribution from attendees in terms of money or food from their farm. 
- 
 #### Cost for full time attendees
-Total cost on camp (three meals, camp stay, internet, facilities) for six weeks, per attendee is expected to stay around Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  
+Total cost on camp (three meals, camp stay, internet, facilities) for six weeks, per attendee is expected to stay around Rs. 15000. This is just to cover the misc. expenses of the program. The organizers do not earn any money from this.  Here's a detailed breakdown of the expenses: https://docs.google.com/spreadsheets/d/1EIukrJNAbknal9yvjAW9ZON8pCO7cz4FpVM3yeZ5OXg/edit#gid=0
 
 ### Cost for day scholars
-For day scholars the cost to camp should be around Rs. 4500 for six weeks. Final cost to be updated by 19th Feb.
+For day scholars the cost to camp should be around Rs. 2000 for six weeks including 1 meal a day.
 
 #### Scholarships are available for Himachali students
 For Himachali learners from financially poor background, there can be a partial or full waiver of the fee. Will be great if you can still contribute towards your food by bring in rice or daal from your farm (if you have one)
@@ -46,8 +40,8 @@ For Himachali learners from financially poor background, there can be a partial 
 During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new). There are some projects by Infinity space on Javascript stack, out of which we will be focusing most on - [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app in React-native/nodejs/elasticsearch to be made and launched at CodeCamp!, [Dalai Lama](https://github.com/mindgreppers/dalailama) - react/nodejs/elasticsearch. 
 Apart from this, we will pick up small projects, or contribute to part of a big project, in teams or solo, and try to make a substantial development in six weeks. At the end of the event, there will be demo of the projects accomplished by us. Our github profiles will reflect the accomplishments and we will feel good about them :)
 
-###Morning programming practice: HackerRank & CodeAcademy & Udacity
-Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. Also, experienced programmers will be present as assistant mentors in this session. Those interested in web development are advised to practice on freecodecamp.com
+###Morning programming practice: [HackerRank](http://hackerrank.com) & [CodeAcademy](http://codeacademy.com)
+Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. Also, experienced programmers will be present as assistant mentors in this session. Those interested in web development are advised to follow [Free Code Camp](http://freecodecamp.com)
 
 ###CodeForIndia X-Prize Submission
 Freeman will also be coordinating a number of volunteers to help develop an Android application to help kids learn math and language skills. While we can use a variety of different skills from Java to illustration on this project, absolute beginners should first gain experience working on smaller projects Ayush will help organize.
