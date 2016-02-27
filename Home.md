@@ -7,8 +7,7 @@ __Leading into [HillHacks.in](http://HillHacks.in) May 21 to June 5__
 CodeCamp is a peer to peer environment to facilitate
 
 * Learning, practicing and teaching
-  * Basics of programming. Focus on Java, JS
-  * Android and web development
+  * Basics of programming. Focus on Java and JavaScript
 * Contributing to open source 
   * [>>Pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects)   
   * [>>Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
