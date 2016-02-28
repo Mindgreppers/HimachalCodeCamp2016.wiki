@@ -38,3 +38,9 @@ Power up the Elasticsearch client in Javascript.
 TODO: Tests using a promise based library
 
 [>>More](https://github.com/Mindgreppers/epicsearch)
+
+# Fix issues for accounting.js javascript library.
+
+This is a lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies. If you want to make an opensource contribution in Javascript, this project is a good and small enough codebase to get your hands dirty.
+
+[>>More](https://github.com/openexchangerates/accounting.js)
