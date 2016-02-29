@@ -18,9 +18,6 @@ CodeCamp is a peer to peer environment to facilitate
 * Having a cultural exchange with a village
 
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
-#### Application deadline: 3rd March
-
-We have a capacity of maximum 40 participants. We are speaking with participants to get to know them. Applicants will be informed before March 6th, 2016. 
 
 ### Location and travel
 
