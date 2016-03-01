@@ -34,15 +34,24 @@ For day scholars the cost to camp should be around Rs. 2000 for six weeks includ
 #### Scholarships are available for Himachali students
 For Himachali learners from financially poor background, there can be a partial or full waiver of the fee. Will be great if you can still contribute towards your food by bring in rice or daal from your farm (if you have one)
 
-### Open source projects
-During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new). There are some projects by Infinity space on Javascript stack, out of which we will be focusing most on - [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app in React-native/nodejs/elasticsearch to be made and launched at CodeCamp!, [Dalai Lama](https://github.com/mindgreppers/dalailama) - react/nodejs/elasticsearch. 
-Apart from this, we will pick up small projects, or contribute to part of a big project, in teams or solo, and try to make a substantial development in six weeks. At the end of the event, there will be demo of the projects accomplished by us. Our github profiles will reflect the accomplishments and we will feel good about them :)
-
 ###Morning programming practice: [HackerRank](http://hackerrank.com) & [CodeAcademy](http://codeacademy.com)
 Freeman will conduct daily sessions helping beginners learn programming by taking classes on CodeAcademy and doing challenges on HackerRank. His background is with Java, but can help beginners in other languages get started as well. Also, experienced programmers will be present as assistant mentors in this session. Those interested in web development are advised to follow [Free Code Camp](http://freecodecamp.com)
 
 ###CodeForIndia X-Prize Submission
 Freeman will also be coordinating a number of volunteers to help develop an Android application to help kids learn math and language skills. While we can use a variety of different skills from Java to illustration on this project, absolute beginners should first gain experience working on smaller projects Ayush will help organize.
+
+### Projects - open source or own!
+During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new). 
+
+For advanced programmers, they can participate in house projects on JS/elasticsearch/React stack by Infinity hackbase - [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app, [Dalai Lama](https://github.com/mindgreppers/dalailama), [Epicsearch](https://github.com/mindgreppers/epicsearch). 
+
+For beginners, we will pick up small projects, like making your own webpage - responsive and with interesting little javascript tweaks and widgets. At the end of the event, there will be demo of whatever we have accomplished during the month. Our github profiles will reflect the accomplishments and we will feel good about them :)
+
+You can work on personal, closed source projects too. Contribution to open source is encouraged, but not a strict condition. Peer to peer learning is a main focus of the camp.
+
+#### Flaura and Fauna of Rakkar
+An interesting project is that of collection of birds and plants spotted in Rakkar area, by children of the village and anyone else who wants to join in! This collection will be fed into an information management system and hosted online as an ongoing project of (the village lab). You can find the details of all projects [here](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
+
 
 ####Daily Schedule
 
