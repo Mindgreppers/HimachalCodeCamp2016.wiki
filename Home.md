@@ -50,7 +50,7 @@ For beginners, we will pick up small projects, like making your own webpage - re
 You can work on personal, closed source projects too. Contribution to open source is encouraged, but not a strict condition. Peer to peer learning is a main focus of the camp.
 
 #### Flaura and Fauna of Rakkar
-An interesting project is that of collection of birds and plants spotted in Rakkar area, by children of the village and anyone else who wants to join in! This collection will be fed into an information management system and hosted online as an ongoing project of (the village lab). You can find the details of all projects [here](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
+An interesting project is that of collection of birds and plants spotted in Rakkar area, by children of the village and anyone else who wants to join in! This collection will be fed into an information management system and hosted online as an ongoing project of [the village lab](https://github.com/Mindgreppers/thevillagelab). You can find the details of all projects [here](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
 
 
 ####Daily Schedule
