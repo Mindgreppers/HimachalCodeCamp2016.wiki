@@ -8,5 +8,8 @@ M - F Daily Schedule
 8 - 9am Yoga (Freeman)   
 10 - 10:30am CFI X-Prize meeting (Freeman) : Short meeting to discuss daily tasks.   
 10:30am - 12:30pm HackerRank session (Freeman) : Work on programming challenges.  
-2:30 - 430pm Project session (Ayush) : Work on open source projects.  
-7:30 - 8pm Meditation (Freeman)   
+2:30 - 430pm Project session (Ayush) : Work on open source projects.
+5 - 7 PM  Engaging, thought provoking, entertaining, transcendental sessions by participants and guests.
+7:30 - 8pm Meditation (Freeman)
+Weekends - Treks to the mountains, exploration of the area. Engaging, thought provoking, entertaining, transcendental sessions by participants and guests.
+
