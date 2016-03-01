@@ -43,7 +43,7 @@ Freeman will also be coordinating a number of volunteers to help develop an Andr
 ### Projects - open source or own!
 During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new). 
 
-For advanced programmers, they can participate in house projects on JS/elasticsearch/React stack by Infinity hackbase - [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app, [Dalai Lama](https://github.com/mindgreppers/dalailama), [Epicsearch](https://github.com/mindgreppers/epicsearch). 
+For advanced programmers, they can participate in house projects on JS/elasticsearch/React stack by Infinity hackbase including [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app, [Epicsearch](https://github.com/mindgreppers/epicsearch). 
 
 For beginners, we will pick up small projects, like making your own webpage - responsive and with interesting little javascript tweaks and widgets. At the end of the event, there will be demo of whatever we have accomplished during the month. Our github profiles will reflect the accomplishments and we will feel good about them :)
 
