@@ -2,8 +2,8 @@
 ##April 4th -May 20th 2016 
 __Leading into [HillHacks.in](http://HillHacks.in) May 21 to June 5__
 
-#Applications are now closed :( 
-###Come to [HillHacks.in](http://HillHacks.in)!!!
+####Applications are now closed :( 
+##Come to [HillHacks.in](http://HillHacks.in)!!!
 
 CodeCamp is a peer to peer environment to facilitate
 
