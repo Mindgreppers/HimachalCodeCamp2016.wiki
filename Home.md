@@ -2,7 +2,7 @@
 ##April 4th -May 20th 2016 
 __Leading into [HillHacks.in](http://HillHacks.in) May 21 to June 5__
 
-##LAST WEEK TO [APPLY](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)!!!
+##Applications are now closed :( Come to [HillHacks.in](http://HillHacks.in)!!!
 
 CodeCamp is a peer to peer environment to facilitate
 
@@ -17,6 +17,7 @@ CodeCamp is a peer to peer environment to facilitate
 * Conducting and participating in [sessions/activities](activities-and-events) around _knowledge share, treks, self-exploration, community service, music, fitness_ etc. _17:00 to rest of the night on weekdays. Full weekends._ [Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new)
 * Having a cultural exchange with a village
 
+###Applications are now closed for the 2016 CodeCamp.
 ###[Apply here](https://docs.google.com/forms/d/1-BUn_hJhqdX4C-zO3jb52qdF5ba6yAZBm-8CKIeFyF0/viewform)
 
 ### Location and travel
