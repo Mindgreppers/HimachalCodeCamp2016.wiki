@@ -1,8 +1,5 @@
-Weekends people will be free to work on projects of their choosing, 
-going trekking in the mountains, make music, be merry, and generally
-do what they want. We would like to encourage people to focus during
-the weeks on improving their skills and contributing to open source projects.
-[Here](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Activities-and-events) you can find out about miscellaneous activities to do.
+We would like to encourage people to focus during
+the weeks on improving their skills and contributing to open source projects. During weekends people will be free to work on projects of their choosing, engage in [other camp activities](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Activities-and-events), stare at the mountains or do whatever they please.
 
 ###Monday - Frinday Daily Schedule
 
@@ -14,10 +11,3 @@ the weeks on improving their skills and contributing to open source projects.
 * 4:30 - 5 pm Tea and snacks
 * 5 - 7:30 PM  Explore as you please. We will also conduct [other activities](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Activities-and-events) and exploration
 * 7:30 - 8 pm Meditation (Freeman)
-
-###Weekends
-* Treks to the mountains. Exploration of the area. 
-* Knowledgeable, thought provoking, fitness related, entertaining, transcendental sessions and activities by participants and guests. [Propose a session or activity yourself](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new)
-* Spotting birds and plants of the area. 
-
-TODO: Start filling a calendar for the sessions.
