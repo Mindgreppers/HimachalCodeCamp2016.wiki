@@ -1,4 +1,4 @@
-For the weekly schedule, please visit [the weekly/daily schedule](/Daily-Schedule)
+For the weekly schedule, please visit [the weekly/daily schedule](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Daily-Schedule)
 
 * River run, bouldering, breathing exercises and bath
 * Treks and night stays at either of two mountain huts: mathila and jwala. Get to see nature close and experience solitude and tranquillity
