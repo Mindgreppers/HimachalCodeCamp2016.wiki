@@ -9,7 +9,7 @@ For the weekly schedule, please visit [the weekly/daily schedule](https://github
 ####Daily and/or weekends
 * Yoga, river run, bouldering by river, bath and play at river Manoni, pranayaam
 * Bhajan and music - by code campers, villagers and local artists. 
-* Open sharing - Open sharing and Q&A about anything under the sun or the moon. Personal and impersonal, both.
+* Open sharing - Sharing and Q&A about anything under the sun or the moon. No moral judgements. Its all about being open, sharing and learning from each other.
 * Spot and identify bird and plant species of the area, with kids of the village. This will be made into an online database. We will use Epicsearch as backend and DalaiLama interface may be used/modified for frontend. This is one of the Javascript stack projects to be done during CodeCamp. 
 
 ####Special events
