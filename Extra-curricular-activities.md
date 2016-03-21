@@ -14,8 +14,10 @@ For the weekly schedule, please visit [the weekly/daily schedule](https://github
 
 ####Special events
 * Play on environmental awareness
+    An interactive play named 'Wilson ki Kahani'. The play explores the life of a person suffering from cancer and his connection with an environment in a very dramatic way.
+Wilson, the simpleton. A regular guy with regular needs diagnosed with cancer and is devastated by this unforeseen turn of events in his life. One night, while thinking about his future his thoughts has drawn him close to his surroundings and the environment. Thus begins the Story of Wilson! A journey that changes Wilson's life and and the life of his city.
 
 ####Note
-The calendar will evolve as the camp starts
+The full calendar will evolve as the camp starts.
 
 ###[Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new) for an activity. We will be open to any kinds of fun and meaningful activities
