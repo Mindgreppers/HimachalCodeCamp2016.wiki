@@ -44,7 +44,8 @@ You can refer to [this issue](https://github.com/Mindgreppers/HimachalCodeCamp20
 _A self-sustaining network for personal and collective empowerment through global and local engagement_
 
 [Read about the idea and inspiration](https://github.com/Mindgreppers/lifemaker/wiki)
-[Check the proposed and evolving feature set](https://github.com/Mindgreppers/lifemaker/issues/66)
+
+[Check the proposed feature set](https://github.com/Mindgreppers/lifemaker/issues/66) Together we will evolve it during codecamp. Then design the apps, develop them and hopefully launch at Hillhacks.
 
 Plan is to explore the idea with an Android app and|or web app. Both will be made using familiar JER stack and EpicSearch. You can read more about the idea and inspiration [here](https://github.com/Mindgreppers/lifemaker/wiki)
 Stack: elasticsearch, epicsearch, nodejs, socket.io react-native-android, react-native
