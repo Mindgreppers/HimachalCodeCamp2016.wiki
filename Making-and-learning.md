@@ -12,7 +12,7 @@ Into exploring the art and domains of ((web|mobile)?programming) (design)? (Open
 Whatever suits you
 
 ###Together we
-####We setup our development environments
+####Will setup our development environments
 ####Make useful and meaningful stuff
 (One pager webapps)* (bigger webapps)* ((hybrid)? mobile apps)* (software libraries)*
 ####Make small bids
