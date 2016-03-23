@@ -16,7 +16,7 @@ CodeCamp is a peer to peer environment to facilitate
   * [>>Pick a suggested project](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Suggested-projects)   
   * [>>Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6)
 * Preparing for [Learning X-Prize](http://learning.xprize.org/) 
-* Making and launching [LifeMaker](github.com/mindgreppers/lifemaker/wiki)
+* Working on open source projects like LifeMaker. [>> More details and suggested projects up for grabs](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Making-and-learning)
 * Yoga in mornings. 
 * Conducting and participating in [sessions/activities](activities-and-events) around _knowledge share, treks, self-exploration, community service, music, fitness_ etc. _17:00 to rest of the night on weekdays. Full weekends._ [Submit your proposal](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new)
 * Having a cultural exchange with a village
