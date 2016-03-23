@@ -46,7 +46,8 @@ Freeman will conduct daily sessions helping beginners learn programming by takin
 Freeman will also be coordinating a number of volunteers to help develop an Android application to help kids learn math and language skills. While we can use a variety of different skills from Java to illustration on this project, absolute beginners should first gain experience working on smaller projects Ayush will help organize.
 
 ### Projects - open source or own!
-During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/new). 
+[Read me!! Suggested projects and details of the session](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Making-and-learning)
+During the 2:30 - 4:30 PM slot, we will do projects. A [suggested list](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) of projects is being compiled. You can also [Propose a project](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) on the same thread.
 
 For advanced programmers, they can participate in house projects on JS/elasticsearch/React stack by Infinity hackbase including [LifeMaker](http://github.com/mindgreppers/lifemaker/wiki) - hybrid android app, [Epicsearch](https://github.com/mindgreppers/epicsearch). 
 
