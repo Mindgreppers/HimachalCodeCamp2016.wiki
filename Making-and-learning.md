@@ -40,11 +40,16 @@ You can refer to [this issue](https://github.com/Mindgreppers/HimachalCodeCamp20
 
 ##LifeMaker
 
-> Awakening and action _for growth_
-_A global and local engagement_
+> Awakening and action for growth
+_A self-sustaining network for personal and collective empowerment through global and local engagement_
 
 Plan is to explore the idea with an Android app and|or web app. Both will be made using familiar JER stack and EpicSearch. You can read more about the idea and inspiration [here](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Making-and-learning)
 Stack: elasticsearch, epicsearch, nodejs, socket.io react-native-android, react-native
+
+We will
+* Design the Android and|or web app
+* Code the apps and the server as needed (Basic work is in place already)
+* Luck and enough zeal by our side, we will complete the minimum viable version during the camp and show it at Hillhacks
 
 ##Nature of the Dhauladhars
 We collect photos/videos/art/information about the birds and plants of Rakkar and neighboring area, with children of the village. We enter the data using Epicsearch/DalaiLama project. We make a one page interface for the users to browse what we collect during the six weeks.
@@ -62,19 +67,22 @@ The module significantly enhances the NodeJS/ES load capacity through an easy wa
 
 ###During codecamp, we will
 * Migrate the following features from Dalai Lama project to EpicSearch
-  * Joins when searching and getting entity documents from database
-  * Dependency management across fields of related entities
-  * Multi-lingual support
+  * Do joins across 'relationships', retrieving documents from either search or get
+  * Automagically manage dependencies across fields of related entities. 
+     * Ex. use case: Income from each of three companies of same parent company should get totalled in parent company's income. Should the developer manually handle such dependencies in her code? Or is it more convenient and less error prone to just _declare the relationship and the dependency_ of 'sum' in a central schema configuration? Epicsearch offers the latter choice.
+  * Multi-lingual support - Any field of any entity can be made multilingual. So in update, search, get you also specify the langauge you want to see results in.
 * Write test cases
 * Enhance the code
-* Document
-* Can consider adding and try to
-* Create a server which communicates using socket.io
-  * The server can be configured for _triggers_
-  * The server sends push notifications on data update and creation
-  * 
-* Can try to add role based access
-* Can try to export as ruby gems or python eggs
+* Document the API and the code
+* Documentation of performance benchmarking against plain elasticsearch client under heavy load. 
+* If interested and time permitting, can further try to
+  * Create a push notification server with elasticsearch/epicsearch/socket.io to support
+    * Triggers: Push events to registered listeners on documents' update or creation (For ex. likes or comments on a discussion/chat thread, to all its participants)
+    * Secure authentication
+  * Role based CRUD access
+     * Document level permissions
+     * Table (Index, in ES terms) level permission
+     * export as ruby gems or python eggs
 
 [>>Github repo](https://github.com/Mindgreppers/epicsearch)
 
