@@ -78,8 +78,11 @@ The module significantly enhances the NodeJS/ES load capacity through an easy wa
 
 [>>Github repo](https://github.com/Mindgreppers/epicsearch)
 
-# Fix issues for accounting.js javascript library.
+# Accounting.js javascript library - Fix issues
 
 This is a lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies. If you want to make an opensource contribution in Javascript, this project is a good and small enough codebase to get your hands dirty.
 
 [>>More](https://github.com/openexchangerates/accounting.js)
+
+# You can come up with more suggestions
+Your are invited to submit more ideas. Every participant is expected to pick up a big commitment or make smaller bids (effort ranging between a day to two weeks), as per their liking. We will mostly do work in pairs for smaller bids and in teams for bigger projects like lifemaker, epicsearch, x-prize etc. Beginners and intermediate programmers are encouraged to learn by watching masters, helping peers and completing own bids. Master programmers do not have to necessarily pick up their own bids. They can contribute by simply helping others on their bids.
