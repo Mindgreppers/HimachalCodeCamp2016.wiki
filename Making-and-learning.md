@@ -76,13 +76,10 @@ The module significantly enhances the NodeJS/ES load capacity through an easy wa
 * Document the API and the code
 * Documentation of performance benchmarking against plain elasticsearch client under heavy load. 
 * If interested and time permitting, can further try to
-  * Create a push notification server with elasticsearch/epicsearch/socket.io to support
-    * Triggers: Push events to registered listeners on documents' update or creation (For ex. likes or comments on a discussion/chat thread, to all its participants)
-    * Secure authentication
-  * Role based CRUD access
+  * Add role based CRUD access with
      * Document level permissions
      * Table (Index, in ES terms) level permission
-     * export as ruby gems or python eggs
+  * export epicsearch API as ruby gems, python egg, a socket.io based push notifications server for uses like real-time conversations/social network (ex. LifeMaker) or information management system (ex. DalaiLama)
 
 [>>Github repo](https://github.com/Mindgreppers/epicsearch)
 
