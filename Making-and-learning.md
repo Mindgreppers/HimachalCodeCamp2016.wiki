@@ -1,0 +1,77 @@
+###We take a plunge
+Into exploring the art and domains of ((web|mobile)?programming) (design)? (Open Source)
+
+###And the stack is
+#### JERA
+(Js)|(Elasticsearch)|(React|React-native|Reflux|Redux) with Pankaj and Ayush for NatureOfDhauladhar, LifeMaker, EpicSearch
+#### HCBJ
+(HTML5)(CSS3)(Bootstrap)?(JQuery)? For the ones taking first baby steps
+#### JA
+(Java)(Android) With Freeman for X-prize competition
+####WSY
+Whatever suits you
+
+###Together we
+####We setup our development environments
+####Make useful and meaningful stuff
+(One pager webapps)* (bigger webapps)* ((hybrid)? mobile apps)* (software libraries)*
+####Make small bids
+Enhancements, test cases, functional testing, user documentation, single page apps etc
+####Make big bids too
+For (ongoing|new) open source projects. 
+####Test and document software
+Important for stability and usability of (Open Source)? software
+####Watch at others doing their magic 
+####Help them out
+
+####Size will not matter
+> quality and usefulness will
+
+###We will show and tell
+Whatever we accomplish - on Github | Fridays | end of Camp | Hillhacks | (personal (webpage | blogs | wikis | elsewhere)?)+
+
+# Schedule
+> Officially: 2:30 - 4:30 pm daily
+> Unofficially: Any time you want to, and can.
+
+#Suggested projects
+
+You can refer to (this issue)[https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6] to discuss about the same and add your suggestion.
+
+##LifeMaker
+
+> Awakening and action _for growth_
+_A global and local engagement_
+
+Plan is to explore the idea with an Android app and|or web app. Both will be made using familiar JER stack and EpicSearch. You can read more about the idea and inspiration (here)(http://github.com/mindgreppers/lifemaker/wiki)
+
+Stack: elasticsearch, epicsearch, nodejs, socket.io react-native-android, react-native
+
+##Nature of the Dhauladhars
+We collect photos/videos/art/information about the birds and plants of Rakkar and neighboring area, with children of the village. We enter the data using Epicsearch/DalaiLama project. We make a one page interface for the users to browse what we collect during the six weeks.
+(Here)[https://github.com/rakkargaon/rakkar-ki-prakriti] is what the children have documented so far
+
+#Epicsearch
+> More power to Elasticsearch in Nodejs
+(try the npm today)[http://npmjs.com/epicsearch]
+
+###As of today
+The module significantly enhances the NodeJS/ES load capacity through an easy way to bulk independent queries of same type for better overall performance
+
+###During codecamp, we will
+* Migrate the following features from Dalai Lama project to EpicSearch
+  * CRUD with relationship management over underlying Nosql. Fairly advanced and absolutely unique.
+  * Multi-lingual support
+* Write test cases
+* Enhance the code
+* Document
+* Can try to add role based access
+* Can try to export as ruby gems or python eggs
+
+[>>Github repo](https://github.com/Mindgreppers/epicsearch)
+
+# Fix issues for accounting.js javascript library.
+
+This is a lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies. If you want to make an opensource contribution in Javascript, this project is a good and small enough codebase to get your hands dirty.
+
+[>>More](https://github.com/openexchangerates/accounting.js)
