@@ -36,35 +36,43 @@ Whatever we accomplish - on Github | Fridays | end of Camp | Hillhacks | (person
 
 #Suggested projects
 
-You can refer to (this issue)[https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6] to discuss about the same and add your suggestion.
+You can refer to [this issue](https://github.com/Mindgreppers/HimachalCodeCamp2016/issues/6) to discuss about the same and add your suggestion.
 
 ##LifeMaker
 
 > Awakening and action _for growth_
 _A global and local engagement_
 
-Plan is to explore the idea with an Android app and|or web app. Both will be made using familiar JER stack and EpicSearch. You can read more about the idea and inspiration (here)(http://github.com/mindgreppers/lifemaker/wiki)
-
+Plan is to explore the idea with an Android app and|or web app. Both will be made using familiar JER stack and EpicSearch. You can read more about the idea and inspiration [here](https://github.com/Mindgreppers/HimachalCodeCamp2016/wiki/Making-and-learning)
 Stack: elasticsearch, epicsearch, nodejs, socket.io react-native-android, react-native
 
 ##Nature of the Dhauladhars
 We collect photos/videos/art/information about the birds and plants of Rakkar and neighboring area, with children of the village. We enter the data using Epicsearch/DalaiLama project. We make a one page interface for the users to browse what we collect during the six weeks.
-(Here)[https://github.com/rakkargaon/rakkar-ki-prakriti] is what the children have documented so far
+[Here](https://github.com/rakkargaon/rakkar-ki-prakriti) is what the children have documented so far
 
 #Epicsearch
 > More power to Elasticsearch in Nodejs
-(try the npm today)[http://npmjs.com/epicsearch]
+
+Some unique features over Nosql to make life better for a systems administrator (performance) and application developer (functionality)
+
+[Try the npm today](http://npmjs.com/epicsearch)
 
 ###As of today
 The module significantly enhances the NodeJS/ES load capacity through an easy way to bulk independent queries of same type for better overall performance
 
 ###During codecamp, we will
 * Migrate the following features from Dalai Lama project to EpicSearch
-  * CRUD with relationship management over underlying Nosql. Fairly advanced and absolutely unique.
+  * Joins when searching and getting entity documents from database
+  * Dependency management across fields of related entities
   * Multi-lingual support
 * Write test cases
 * Enhance the code
 * Document
+* Can consider adding and try to
+* Create a server which communicates using socket.io
+  * The server can be configured for _triggers_
+  * The server sends push notifications on data update and creation
+  * 
 * Can try to add role based access
 * Can try to export as ruby gems or python eggs
 
