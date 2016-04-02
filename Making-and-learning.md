@@ -62,7 +62,7 @@ We collect photos/videos/art/information about the birds and plants of Rakkar an
 #Epicsearch
 > More power to Elasticsearch in Nodejs
 
-Some unique features over Nosql to make life better for a systems administrator (performance) and application developer (functionality)
+Some unique features over Nosql to make life better for a systems administrator (performance) and application developer (functionality). Ex. bulking of similar queries, relationship management over Nosql (joins and percolate updates over graph)
 
 [Try the npm today](http://npmjs.com/epicsearch)
 
